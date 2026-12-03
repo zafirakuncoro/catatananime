@@ -1,5 +1,5 @@
 baseURL: "https://zafirakuncoro.github.io/catatananime/"
-title: "Anime Musim Ini"
+title: "Catatan Anime"
 theme: PaperMod
 languageCode: id-ID
 defaultContentLanguage: id
@@ -16,7 +16,7 @@ params:
   ShowBreadCrumbs: true
   ShowCodeCopyButtons: false
   homeInfoParams:
-    Title: "Anime Musim Ini 🎌"
+    Title: "Catatan Anime 🎌"
     Content: "Ulasan, jadwal tayang, dan pembahasan anime yang sedang on-going — dari fans, untuk fans."
   socialIcons: []
 
